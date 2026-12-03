@@ -35,6 +35,7 @@ defaults:
 
 ---
 layout: new-section
+sectionImage: /section-illustration.svg
 ---
 
 # 一、EPSCore 換皮＋.NET 10 大版更
@@ -172,6 +173,7 @@ SDK、net10.0、EF Core 10
 
 ---
 layout: new-section
+sectionImage: /section-illustration.svg
 ---
 
 # 二、客戶專案
@@ -333,6 +335,7 @@ layout: new-section
 
 ---
 layout: new-section
+sectionImage: /section-illustration.svg
 ---
 
 # 三、TIPO — 690
@@ -474,6 +477,7 @@ layout: new-section
 
 ---
 layout: new-section
+sectionImage: /section-illustration.svg
 ---
 
 # 四、內部：可觀測性與小應用
