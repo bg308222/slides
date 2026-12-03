@@ -44,7 +44,7 @@ sectionImage: /section-illustration.svg
 
 ---
 
-# 大版更分三步
+# 大版更的三個步驟
 
 <div class="text-sm opacity-70 mb-4">換皮分支與 .NET 10 升版分支各自完成，要合成一次大版更；原本的 UI test 只驗了 layout，沒有驗商業邏輯</div>
 
@@ -486,7 +486,7 @@ log 進 OpenObserve → n8n 接 MCP → 應用使用量報告
 
 ---
 
-# 三步是連貫的
+# 從 log 進 OpenObserve 到使用量報告的三步
 
 <div class="grid grid-cols-3 gap-4">
 
