@@ -1,0 +1,5 @@
+/* unicorn 主題的標題用 bg-clip-text 漸層，行高太緊會切掉 g、p 等字母的下緣 */
+.slidev-layout h1 {
+  line-height: 1.3;
+  padding-bottom: 0.12em;
+}

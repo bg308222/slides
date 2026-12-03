@@ -602,7 +602,7 @@ log 進 OpenObserve → n8n 接 MCP → 應用使用量報告
 - [EPS-177760 \[臺大醫院_EDU\]\[Core\]:10:00 正式機AP及DB分機部署調整](https://plan.in.twpat.com/eps/issue/EPS-177760)
 - [EPS-1000002 \[臺大醫院_EDU\]\[Core\]: 人資 API 外部連線設定與調整](https://plan.in.twpat.com/eps/issue/EPS-1000002)
 - [ECSTEN-1000048 \[乾瞻_ECS\]\[Ten\]:開發資料轉置工具（API 轉入已結案舊案）](https://plan.in.twpat.com/ecs/issue/ECSTEN-1000048)
-- [EPS-1000000 \[日月光_EPS\]\[Core\] 10 :00 MAC 環境設定線上會議](https://plan.in.twpat.com/eps/issue/EPS-1000000)
+- [EPS-1000000 \[日月光_EPS\]\[Core\] 10 \:00 MAC 環境設定線上會議](https://plan.in.twpat.com/eps/issue/EPS-1000000)
 - [TIPO-1000813 內部站台 RKE2、正式區站台 GKE、測試區站台 GKE 相互配合建構調整](https://plan.in.twpat.com/tipo/issue/TIPO-1000813)
 - [TIPO-1000819 調整正式區 STS 資源定義，配合 TIPO-1000813 一起更新建構包](https://plan.in.twpat.com/tipo/issue/TIPO-1000819)
 - [TIPO-1001152 追蹤測試區 run-test 前手動改名 twip_finder（s690-web 降回 1.2.x）](https://plan.in.twpat.com/tipo/issue/TIPO-1001152)
